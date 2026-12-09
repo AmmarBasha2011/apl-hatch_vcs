@@ -1,20 +1,20 @@
 {
-  "name": "hatch_vcs",
-  "package": "hatch-vcs",
-  "version": "1.0.0",
-  "title": "مكتبة hatch_vcs — مكتبة hatch_vcs للغة APL للغة APL",
-  "description": "مكتبة hatch_vcs للغة APL. كلمات عربية للغة APL تلف حزمة hatch_vcs.",
-  "entry": "hatch_vcs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hatch-vcs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hatch_vcs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hatch_vcs"
+ "name": "hatch_vcs",
+ "package": "hatch-vcs",
+ "version": "1.0.0",
+ "title": "مكتبة hatch_vcs للغة APL",
+ "description": "مكتبة hatch_vcs للغة APL. كلمات عربية للغة APL تلف حزمة hatch_vcs.",
+ "entry": "hatch_vcs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hatch-vcs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hatch_vcs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hatch_vcs"
 }
